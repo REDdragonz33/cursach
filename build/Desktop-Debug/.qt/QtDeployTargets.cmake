@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_PassAnalyzer_FILE /home/rd3/labaY/2_semak/PassAnalyzer_Qt6/build/Desktop-Debug/PassAnalyzer)
+set(__QT_DEPLOY_TARGET_PassAnalyzer_TYPE EXECUTABLE)

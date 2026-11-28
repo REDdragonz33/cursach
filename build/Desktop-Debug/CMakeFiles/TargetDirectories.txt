@@ -1,0 +1,5 @@
+/home/rd3/labaY/2_semak/PassAnalyzer_Qt6/build/Desktop-Debug/CMakeFiles/PassAnalyzer.dir
+/home/rd3/labaY/2_semak/PassAnalyzer_Qt6/build/Desktop-Debug/CMakeFiles/edit_cache.dir
+/home/rd3/labaY/2_semak/PassAnalyzer_Qt6/build/Desktop-Debug/CMakeFiles/rebuild_cache.dir
+/home/rd3/labaY/2_semak/PassAnalyzer_Qt6/build/Desktop-Debug/CMakeFiles/PassAnalyzer_autogen_timestamp_deps.dir
+/home/rd3/labaY/2_semak/PassAnalyzer_Qt6/build/Desktop-Debug/CMakeFiles/PassAnalyzer_autogen.dir
