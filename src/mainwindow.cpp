@@ -9,6 +9,7 @@
 #include <QDir>
 #include <QStandardPaths>
 #include <QLineEdit>
+#include <QCheckBox>   
 
 #include <QTabWidget>
 #include <QWidget>
