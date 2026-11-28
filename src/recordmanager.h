@@ -2,6 +2,7 @@
 #define RECORDMANAGER_H
 
 #include "passwordanalyzer.h"
+
 #include <QDateTime>
 #include <QVector>
 
@@ -24,9 +25,11 @@ public:
 
     bool load(QString* error = nullptr);
     bool save(QString* error = nullptr) const;
+
     quint32 add(const QString& title, const AnalysisResult& result);
     bool updateTitle(quint32 id, const QString& title);
     bool remove(quint32 id);
+
     const QVector<AnalysisRecord>& records() const;
     bool findById(quint32 id, AnalysisRecord& result) const;
     bool saveWeakRecords(const QString& fileName, int maxScore = 1) const;

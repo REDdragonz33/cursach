@@ -20,6 +20,9 @@ class PasswordAnalyzer
 {
 public:
     AnalysisResult analyze(const QString& phrase, bool dictionaryMatch) const;
+
+private:
+    static QString humanTime(long double seconds);
 };
 
 #endif
