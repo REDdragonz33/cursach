@@ -1,0 +1,78 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-f5ebdc15457944623624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "PassAnalyzer",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "PassAnalyzer::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-PassAnalyzer-Debug-1b791ab340db20c3551f.json",
+					"name" : "PassAnalyzer",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "PassAnalyzer_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-PassAnalyzer_autogen-Debug-8c8125e1fd77ec790c41.json",
+					"name" : "PassAnalyzer_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "PassAnalyzer_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-PassAnalyzer_autogen_timestamp_deps-Debug-bc616d4821698f4efbd8.json",
+					"name" : "PassAnalyzer_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/rd3/labaY/2_semak/PassAnalyzer_Qt6/build/Desktop-Debug",
+		"source" : "/home/rd3/labaY/2_semak/PassAnalyzer_Qt6"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

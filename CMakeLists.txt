@@ -7,7 +7,7 @@ set(CMAKE_AUTOMOC ON)
 set(CMAKE_AUTOUIC ON)
 set(CMAKE_AUTORCC ON)
 
-find_package(Qt6 REQUIRED COMPONENTS Widgets)
+find_package(Qt6 REQUIRED COMPONENTS Widgets Network)
 find_package(OpenSSL REQUIRED)
 
 add_executable(PassAnalyzer
@@ -22,7 +22,14 @@ add_executable(PassAnalyzer
     src/recordmanager.cpp
     src/authmanager.h
     src/authmanager.cpp
+    src/pwnedchecker.h
+    src/pwnedchecker.cpp
 )
 
-target_link_libraries(PassAnalyzer PRIVATE Qt6::Widgets OpenSSL::Crypto)
+target_link_libraries(PassAnalyzer PRIVATE
+    Qt6::Widgets
+    Qt6::Network
+    OpenSSL::Crypto
+)
+
 target_include_directories(PassAnalyzer PRIVATE src)

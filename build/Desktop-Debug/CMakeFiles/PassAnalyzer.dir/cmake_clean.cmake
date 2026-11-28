@@ -15,6 +15,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/PassAnalyzer.dir/src/mainwindow.cpp.o.d"
   "CMakeFiles/PassAnalyzer.dir/src/passwordanalyzer.cpp.o"
   "CMakeFiles/PassAnalyzer.dir/src/passwordanalyzer.cpp.o.d"
+  "CMakeFiles/PassAnalyzer.dir/src/pwnedchecker.cpp.o"
+  "CMakeFiles/PassAnalyzer.dir/src/pwnedchecker.cpp.o.d"
   "CMakeFiles/PassAnalyzer.dir/src/recordmanager.cpp.o"
   "CMakeFiles/PassAnalyzer.dir/src/recordmanager.cpp.o.d"
   "PassAnalyzer"

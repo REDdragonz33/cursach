@@ -299,6 +299,30 @@ src/passwordanalyzer.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/PassAnalyzer.dir/build.make CMakeFiles/PassAnalyzer.dir/src/passwordanalyzer.cpp.s
 .PHONY : src/passwordanalyzer.cpp.s
 
+src/pwnedchecker.o: src/pwnedchecker.cpp.o
+.PHONY : src/pwnedchecker.o
+
+# target to build an object file
+src/pwnedchecker.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PassAnalyzer.dir/build.make CMakeFiles/PassAnalyzer.dir/src/pwnedchecker.cpp.o
+.PHONY : src/pwnedchecker.cpp.o
+
+src/pwnedchecker.i: src/pwnedchecker.cpp.i
+.PHONY : src/pwnedchecker.i
+
+# target to preprocess a source file
+src/pwnedchecker.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PassAnalyzer.dir/build.make CMakeFiles/PassAnalyzer.dir/src/pwnedchecker.cpp.i
+.PHONY : src/pwnedchecker.cpp.i
+
+src/pwnedchecker.s: src/pwnedchecker.cpp.s
+.PHONY : src/pwnedchecker.s
+
+# target to generate assembly for a file
+src/pwnedchecker.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/PassAnalyzer.dir/build.make CMakeFiles/PassAnalyzer.dir/src/pwnedchecker.cpp.s
+.PHONY : src/pwnedchecker.cpp.s
+
 src/recordmanager.o: src/recordmanager.cpp.o
 .PHONY : src/recordmanager.o
 
@@ -352,6 +376,9 @@ help:
 	@echo "... src/passwordanalyzer.o"
 	@echo "... src/passwordanalyzer.i"
 	@echo "... src/passwordanalyzer.s"
+	@echo "... src/pwnedchecker.o"
+	@echo "... src/pwnedchecker.i"
+	@echo "... src/pwnedchecker.s"
 	@echo "... src/recordmanager.o"
 	@echo "... src/recordmanager.i"
 	@echo "... src/recordmanager.s"
